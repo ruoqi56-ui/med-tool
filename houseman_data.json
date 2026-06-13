@@ -1,0 +1,9 @@
+{
+  "patients": {},
+  "settings": {
+    "posting": "Surgery",
+    "ward": "",
+    "dr_name": "",
+    "api_key": ""
+  }
+}
